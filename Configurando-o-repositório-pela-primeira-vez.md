@@ -1,5 +1,5 @@
 ## Introdução
-Este tutorial ensina como configurar o usuário do Git no seu computador, como clonar este repositório na sua máquina e como criar uma branch pessoal para edições.
+Este tutorial ensina como configurar o usuário do Git no seu computador, como clonar este repositório na sua máquina e como trocar para a branch de desenvolvimento.
 
 ## Tutorial 
 ### 1 - Configurando o email no Git Bash
@@ -29,9 +29,9 @@ Após clonar, entre na pasta recém-criada por meio do próprio bash, usando o s
 
 O Git é muito famoso pelo seu sistema de branchs, por ser de fácil, prático e rápido de usar. No desenvolvimento de projetos em equipe, geralmente são criadas branchs para cada implementação nova no sistema, para que seja evitado conflito de alterações e outras complicações.
 
-Antes de atacar o código, primeiro, **crie uma branch pessoal sua**! Mas como? Fácil, basta digitar o seguinte código no seu Bash:
+Antes de atacar o código, primeiro, **troque para a branch de desenvolvimento**! Mas como? Fácil, basta digitar o seguinte código no seu Bash:
 
-`git checkout -b branch_seunome`
+`git checkout desenvolvimento`
 
 O comando `checkout` é utilizado para apontar o HEAD para uma outra branch ou commit da sua escolha. Use a opção `-b` caso você queira criar uma nova branch e dar um checkout automaticamente para ela.
 
