@@ -38,4 +38,4 @@ O comando `checkout` é utilizado para apontar o HEAD para uma outra branch ou c
 ![Exemplo 2](https://storage.kraken.io/kk8yWPxzXVfBD3654oMN/2e1d719f1b70ee891cea0486f745d8ae/git-branch-head-hello.png)
 
 ## Conclusão
-Pronto! Agora seu repositório local está pronto para quaisquer modificações que você desejar fazer. Lembre-se apenas de se habituar a sempre salvar o seu trabalho no repositório remoto (online), por meio dos commits. Para saber mais sobre como fazer commits e subí-los para o GitHub, clique aqui.
+Pronto! Agora seu repositório local está pronto para quaisquer modificações que você desejar fazer. Lembre-se apenas de se habituar a sempre salvar o seu trabalho no repositório remoto (online), por meio dos commits. Para saber mais sobre como fazer commits e subí-los para o GitHub, clique [aqui](https://github.com/chrisderick/ciri-project-frontend/wiki/Desenvolvendo-no-reposit%C3%B3rio).
