@@ -1,4 +1,4 @@
-Antes de começar as edições:
+### Antes de começar as edições:
 
 `git checkout desenvolvimento`
 
@@ -6,12 +6,15 @@ Antes de começar as edições:
 
 `git pull`
 
-Depois de fazer as edições:
+### Depois de fazer as edições:
 
 `git add .`
 
 `git commit -m "Escrever uma descrição pro commit aqui"`
 
 `git push origin desenvolvimento`
+
+
+***
 
 Pronto, branch de desenvolvimento atualizada! :)
